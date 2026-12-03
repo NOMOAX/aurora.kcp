@@ -1,16 +1,13 @@
 {
   "name": "com.kevin-games.aurora.kcp",
   "displayName": "Aurora KCP",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "unity": "2021.2",
   "description": "KCP ARQ protocol: trades 10%-20% of extra bandwidth for an average latency 30%-40% lower than TCP.\n\nDependencies:\n- Aurora (https://github.com/NOMOAX/aurora.git)",
-  "keywords": [
-    "aurora",
-    "kcp",
-    "network"
-  ],
+  "documentationUrl": "https://github.com/NOMOAX/aurora.kcp/blob/HEAD/README.md",
+  "licensesUrl": "https://github.com/NOMOAX/aurora.kcp/blob/HEAD/LICENSE",
   "dependencies": {
-    "com.kevin-games.aurora": "2.0.2"
+    "com.kevin-games.aurora": "2.0.3"
   },
   "author": {
     "name": "Kevin Games",

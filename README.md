@@ -1,7 +1,7 @@
 # Aurora KCP
 
 ![license](https://img.shields.io/github/license/NOMOAX/aurora.kcp)
-![version](https://img.shields.io/badge/version-0.1.1-blue)
+![version](https://img.shields.io/badge/version-0.1.2-blue)
 ![lowest Unity version](https://img.shields.io/badge/Unity-2021.2%2B-blue)
 
 KCP is a fast and reliable ARQ (Automatic Repeat reQuest) protocol: it trades 10%-20% of extra bandwidth for an average latency 30%-40% lower than TCP.
