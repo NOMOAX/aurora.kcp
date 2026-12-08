@@ -1,7 +1,7 @@
 # Aurora KCP
 
 ![许可](https://img.shields.io/github/license/NOMOAX/aurora.kcp)
-![版本](https://img.shields.io/badge/version-0.1.2-blue)
+![版本](https://img.shields.io/badge/version-0.1.3-blue)
 ![最低 Unity 版本](https://img.shields.io/badge/Unity-2021.2%2B-blue)
 
 KCP 是一个快速可靠的自动重传请求（ARQ, Automatic Repeat reQuest）协议：它用 10%-20% 的额外带宽换取比 TCP 低 30%-40% 的平均延迟。
